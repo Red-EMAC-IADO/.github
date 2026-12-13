@@ -28,7 +28,7 @@ red: cada sensor o desarrollo tiene su repositorio con el firmware, la placa
 | Repositorio | Qué es | Estado |
 |---|---|---|
 | **datalogger-emac** | Datalogger EMAC: el centro de todas las estaciones y boyas | Próximamente |
-| [**sensor-olas-imu**](https://github.com/red-emac-iado/sensor-olas-imu) | IMU-3070-DA, sensor inercial de oleaje y compás (Raspberry Pi Pico, MicroPython) | Firmware 1.7 |
+| [**sensor-olas-imu**](https://github.com/Red-EMAC-IADO/sensor-olas-imu) | IMU-3070-DA, sensor inercial de oleaje y compás (Raspberry Pi Pico, MicroPython) | Firmware 1.7 |
 | **microboya** | Microboya EMAC | Próximamente |
 | **lancha-dron** | Lancha dron para relevamientos | Próximamente |
 | **estacion-costera** | Estación meteorológica y oceanográfica costera | Próximamente |
@@ -41,11 +41,11 @@ pruebas automáticas antes de cargar algo en un equipo.
 ## Responsable
 
 **Dr. Ing. Alejandro J. Vitale**
-Doctor en Ingeniería Electrónica, investigador del CONICET en el Instituto
-Argentino de Oceanografía (IADO, CONICET-UNS) y docente del Departamento de
-Geografía y Turismo de la Universidad Nacional del Sur. Integra el equipo
-del IADO desde 2005, donde desarrolla instrumental oceanográfico y
-ambiental de bajo costo, y es titular de la Red EMAC.
+Doctor en Ingeniería Electrónica. Investigador Asistente del CONICET,
+vicedirector del Instituto Argentino de Oceanografía (IADO, CONICET-UNS) y
+profesor de la Universidad Nacional del Sur. Integra el equipo del IADO desde
+2005, donde desarrolla instrumental oceanográfico y ambiental de bajo costo,
+y es titular de la Red EMAC.
 
 ## Publicaciones
 
