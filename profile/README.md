@@ -47,6 +47,8 @@ profesor de la Universidad Nacional del Sur. Integra el equipo del IADO desde
 2005, donde desarrolla instrumental oceanográfico y ambiental de bajo costo,
 y es titular de la Red EMAC.
 
+ORCID: [0000-0002-8654-2075](https://orcid.org/0000-0002-8654-2075)
+
 ## Publicaciones
 
 - Nogueira, Vitale et al. (2025). *HardwareX* 22, e00657: boya EMAC V3.0 y
